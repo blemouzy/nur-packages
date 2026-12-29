@@ -4,7 +4,7 @@ _default:
 shell:
     nix shell nixpkgs#nix-update
 
-update: update-bb-imager update-dtsfmt update-envoluntary update-potracer update-supernote-tool
+update: update-bb-imager update-dtsfmt update-envoluntary update-potracer update-supernotelib
 
 update-bb-imager:
     nix-update --flake bb-imager
@@ -18,5 +18,5 @@ update-envoluntary:
 update-potracer:
     nix-update --flake potracer
 
-update-supernote-tool:
-    nix-update --flake supernote-tool
+update-supernotelib:
+    nix-update --flake supernotelib
