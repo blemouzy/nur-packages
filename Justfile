@@ -1,6 +1,9 @@
 _default:
     @just --list
 
+build:
+    nix shell -f '<nixpkgs>' nix-build-uncached -c nix-build-uncached ci.nix -A cacheOutputs
+
 shell:
     nix shell nixpkgs#nix-update
 
